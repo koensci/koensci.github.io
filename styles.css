@@ -1,0 +1,261 @@
+:root {
+  --bg: #faf9f5;
+  --surface: #ffffff;
+  --border: #e6e3da;
+  --text: #1f1c24;
+  --muted: #5a5662;
+  --link: #332c3d;
+  --link-hover: #000000;
+  --pill-bg: #f2f0e9;
+  --pill-hover: #e7e3d8;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #121318;
+    --surface: #181a21;
+    --border: #282b36;
+    --text: #f0efe9;
+    --muted: #a6a4b0;
+    --link: #e4e2eb;
+    --link-hover: #ffffff;
+    --pill-bg: #222530;
+    --pill-hover: #2d3140;
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, Helvetica, Arial, sans-serif;
+  line-height: 1.55;
+}
+
+a {
+  color: var(--link);
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--link-hover);
+}
+
+.page {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 56px 24px 48px;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 44px;
+}
+
+.header h1 {
+  margin: 0 0 8px;
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+}
+
+.subtitle {
+  margin: 0;
+  color: var(--muted);
+  font-size: 1.02rem;
+}
+
+.subtitle a {
+  margin-left: 6px;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-color: var(--border);
+}
+
+.subtitle a:hover {
+  text-decoration-color: currentColor;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 28px 24px 24px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+}
+
+.logo-link {
+  display: inline-block;
+  margin-bottom: 14px;
+  transition: transform 0.16s ease;
+}
+
+.logo-link:hover {
+  transform: translateY(-3px);
+}
+
+.logo-link img {
+  display: block;
+  width: 148px;
+  height: auto;
+}
+
+.card h2 {
+  margin: 0 0 8px;
+  font-size: 1.25rem;
+  font-weight: 650;
+  letter-spacing: -0.015em;
+}
+
+.desc {
+  margin: 0 0 18px;
+  color: var(--muted);
+  font-size: 0.93rem;
+  max-width: 34ch;
+  flex: 1;
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+
+.links a,
+.more-links a {
+  display: inline-block;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: var(--pill-bg);
+  font-size: 0.84rem;
+  font-weight: 500;
+  transition: background 0.14s ease;
+}
+
+.links a:hover,
+.more-links a:hover {
+  background: var(--pill-hover);
+}
+
+.more {
+  margin-top: 32px;
+  padding: 20px 24px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+}
+
+.more-title {
+  margin: 0 0 14px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+}
+
+.more-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.more-list li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 12px 0;
+  border-top: 1px solid var(--border);
+}
+
+.more-list li:first-child {
+  border-top: none;
+  padding-top: 2px;
+}
+
+.more-list li:last-child {
+  padding-bottom: 2px;
+}
+
+.more-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.more-name {
+  font-weight: 650;
+  font-size: 0.98rem;
+}
+
+.more-name:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.more-desc {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.more-desc code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.85em;
+}
+
+.more-links {
+  display: flex;
+  flex-shrink: 0;
+  gap: 8px;
+}
+
+.footer {
+  margin-top: 40px;
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.86rem;
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+@media (max-width: 680px) {
+  .page {
+    padding: 36px 16px 36px;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .more-list li {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

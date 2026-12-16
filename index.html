@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>koensci — Pure-Rust Genomics Tools</title>
+  <meta name="description" content="Fast, BAM-free genomics and chromatin profiling tools in pure Rust: langur, loris, spurfowl, drongo, lanceotron-rs, and rusty-hiccups." />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="page">
+    <header class="header">
+      <h1>koensci</h1>
+      <p class="subtitle">
+        Fast, zero-BAM, bit-deterministic genomics tools in safe pure Rust.
+        <a href="https://github.com/koensci" target="_blank" rel="noopener">github.com/koensci</a>
+      </p>
+    </header>
+
+    <section class="grid" aria-label="Core genomics suite">
+      <article class="card">
+        <a class="logo-link" href="https://github.com/koensci/langur" target="_blank" rel="noopener" aria-label="langur on GitHub">
+          <img src="assets/langur_logo.png" alt="langur logo" width="160" height="180" />
+        </a>
+        <h2><a href="https://github.com/koensci/langur" target="_blank" rel="noopener">langur</a></h2>
+        <p class="desc">BAM-free alternative splicing, 3&#8242;-UTR APA, cryptic junction discovery, and gene expression from bulk RNA-seq.</p>
+        <div class="links">
+          <a href="https://github.com/koensci/langur" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://crates.io/crates/langur" target="_blank" rel="noopener">crates.io</a>
+          <a href="https://doi.org/10.5281/zenodo.24615835" target="_blank" rel="noopener">DOI</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <a class="logo-link" href="https://github.com/koensci/loris" target="_blank" rel="noopener" aria-label="loris on GitHub">
+          <img src="assets/loris_logo.png" alt="loris logo" width="160" height="180" />
+        </a>
+        <h2><a href="https://github.com/koensci/loris" target="_blank" rel="noopener">loris</a></h2>
+        <p class="desc">Single-pass, zero-BAM expressed SNVs, indels, gene fusions, ASE, CNVs, and forensic sample QC from bulk RNA-seq.</p>
+        <div class="links">
+          <a href="https://github.com/koensci/loris" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://crates.io/crates/loris" target="_blank" rel="noopener">crates.io</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <a class="logo-link" href="https://github.com/koensci/spurfowl" target="_blank" rel="noopener" aria-label="spurfowl on GitHub">
+          <img src="assets/spurfowl_logo.png" alt="spurfowl logo" width="160" height="180" />
+        </a>
+        <h2><a href="https://github.com/koensci/spurfowl" target="_blank" rel="noopener">spurfowl</a></h2>
+        <p class="desc">Single-pass, zero-BAM germline and somatic variant, CNV, TMB, and MSI profiling from WES and DNA panels.</p>
+        <div class="links">
+          <a href="https://github.com/koensci/spurfowl" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://crates.io/crates/spurfowl" target="_blank" rel="noopener">crates.io</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <a class="logo-link" href="https://github.com/koensci/drongo" target="_blank" rel="noopener" aria-label="drongo on GitHub">
+          <img src="assets/drongo_logo.png" alt="drongo logo" width="160" height="180" />
+        </a>
+        <h2><a href="https://github.com/koensci/drongo" target="_blank" rel="noopener">drongo</a></h2>
+        <p class="desc">Single-pass, zero-BAM chromatin profiling, BigWig tracks, forensic STR/SNP QC, and regulatory genomics from ATAC-seq, CUT&amp;RUN, and ChIP-seq.</p>
+        <div class="links">
+          <a href="https://github.com/koensci/drongo" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://crates.io/crates/drongo" target="_blank" rel="noopener">crates.io</a>
+        </div>
+      </article>
+    </section>
+
+    <section class="more" aria-label="Additional tools">
+      <h2 class="more-title">More Tools</h2>
+      <ul class="more-list">
+        <li>
+          <div class="more-info">
+            <a class="more-name" href="https://github.com/koensci/lanceotron-rs" target="_blank" rel="noopener">lanceotron-rs</a>
+            <span class="more-desc">Pure-Rust LanceOtron chromatin peak calling with Apple Metal GPU and CPU/AMX acceleration.</span>
+          </div>
+          <div class="more-links">
+            <a href="https://github.com/koensci/lanceotron-rs" target="_blank" rel="noopener">GitHub</a>
+            <a href="https://crates.io/crates/lanceotron-rs" target="_blank" rel="noopener">crates.io</a>
+          </div>
+        </li>
+        <li>
+          <div class="more-info">
+            <a class="more-name" href="https://github.com/koensci/rusty-hiccups" target="_blank" rel="noopener">rusty-hiccups</a>
+            <span class="more-desc">Pure-Rust, CPU-only Juicer HiCCUPS chromatin loop caller directly on <code>.mcool</code>/<code>.cool</code> and <code>.pairs</code>.</span>
+          </div>
+          <div class="more-links">
+            <a href="https://github.com/koensci/rusty-hiccups" target="_blank" rel="noopener">GitHub</a>
+            <a href="https://crates.io/crates/rusty-hiccups" target="_blank" rel="noopener">crates.io</a>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <footer class="footer">
+      <span>MIT License</span>
+      <span aria-hidden="true">&middot;</span>
+      <a href="https://github.com/koensci" target="_blank" rel="noopener">GitHub</a>
+    </footer>
+  </main>
+</body>
+</html>
