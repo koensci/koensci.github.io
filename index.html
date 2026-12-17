@@ -78,13 +78,13 @@
         <li>
           <h3 class="integration-label">Built-in QC</h3>
           <p class="integration-desc">
-            Runs by default across all four tools via <code>genomics-qc</code>: DepMap cell-line authentication, contamination, 4-way cross-assay kinship, <em>Mycoplasma</em>, viral, and CRISPR vector screening, and genetic sex QC. Pass <code>-d &lt;.gann&gt;</code> for full gnomAD, ClinVar, and cross-species tracks.
+            Runs by default across all four tools via <code>genomics-qc</code>: DepMap cell-line authentication, contamination, 4-way cross-assay kinship, <em>Mycoplasma</em>, viral, and CRISPR vector screening, and genetic sex QC. Also runs zero-index and alignment-free directly on raw FASTQ/stdin across any human assay in seconds (~28 MB RAM) via standalone <code>genomics-qc</code> or <code>&lt;tool&gt; qc</code>; pass <code>-d &lt;.gann&gt;</code> for full gnomAD, ClinVar, and cross-species tracks.
           </p>
         </li>
         <li>
           <h3 class="integration-label">Shared core</h3>
           <p class="integration-desc">
-            <code>#![forbid(unsafe_code)]</code>, bit-deterministic across threads, <code>tabix</code>-ready BGZF, powered by <a href="https://github.com/koensci/genomics-rs" target="_blank" rel="noopener"><code>genomics-rs</code></a>.
+            <code>#![forbid(unsafe_code)]</code>, bit-reproducible across threads, <code>tabix</code>-ready BGZF, powered by <a href="https://github.com/koensci/genomics-rs" target="_blank" rel="noopener"><code>genomics-rs</code></a>.
           </p>
         </li>
       </ul>
@@ -116,7 +116,7 @@
         <li>
           <div class="more-info">
             <a class="more-name" href="https://github.com/koensci/genomics-rs" target="_blank" rel="noopener">genomics-rs</a>
-            <span class="more-desc">Shared Rust crates (<a href="https://crates.io/crates/genomics-core" target="_blank" rel="noopener"><code>genomics-core</code></a>, <a href="https://crates.io/crates/genomics-qc" target="_blank" rel="noopener"><code>genomics-qc</code></a>, <a href="https://crates.io/crates/genomics-anno" target="_blank" rel="noopener"><code>genomics-anno</code></a>) for sequence I/O, BGZF, built-in forensic QC, and <code>.gann</code> databases.</span>
+            <span class="more-desc">Shared Rust crates (<a href="https://crates.io/crates/genomics-core" target="_blank" rel="noopener"><code>genomics-core</code></a>, <a href="https://crates.io/crates/genomics-qc" target="_blank" rel="noopener"><code>genomics-qc</code></a>, <a href="https://crates.io/crates/genomics-qc-cli" target="_blank" rel="noopener"><code>genomics-qc-cli</code></a>, <a href="https://crates.io/crates/genomics-anno" target="_blank" rel="noopener"><code>genomics-anno</code></a>) for sequence I/O, BGZF, standalone zero-index <code>genomics-qc</code> FASTQ QC, and <code>.gann</code> databases.</span>
           </div>
           <div class="more-links">
             <a href="https://github.com/koensci/genomics-rs" target="_blank" rel="noopener">GitHub</a>
